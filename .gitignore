@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+
+# Node
+node_modules/
+.next/
+out/
+*.log
+
+# OS
+.DS_Store
